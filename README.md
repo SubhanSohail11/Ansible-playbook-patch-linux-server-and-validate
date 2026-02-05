@@ -21,8 +21,9 @@ This is especially useful for engineers who need to keep track of system state, 
 Ensures critical system services are running after reboot:
 - `ssh`
 - `cron`  
-(You can add more as needed.)
+(More can be added as needed.)
 
 ### Application Health Check  
 Validates that your application process (e.g., `myapp`) is running after patching.
+
 
